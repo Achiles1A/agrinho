@@ -1,7 +1,16 @@
-const botao = document.getElementById("btnMensagem");
-const mensagem = document.getElementById("mensagem");
+const numero = document.getElementById("numero");
 
-botao.addEventListener("click", () => {
-    mensagem.textContent =
-        "O campo e a cidade juntos constroem um futuro mais sustentável!";
-});
+let valor = 0;
+
+const contador = setInterval(() => {
+
+    valor += 50;
+
+    numero.textContent =
+    valor.toLocaleString("pt-BR");
+
+    if(valor >= 10000){
+        clearInterval(contador);
+    }
+
+}, 15);
